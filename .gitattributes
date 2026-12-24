@@ -1,4 +1,9 @@
-# Exclude preserved legacy PayBridge PHP reference files from GitHub language stats
-*.php linguist-vendored
-composer.json linguist-vendored
-composer.lock linguist-vendored
+# Exclude preserved legacy PayBridge PHP/Blade reference files from GitHub language stats
+*.php linguist-vendored=true
+*.blade.php linguist-vendored=true
+src/** linguist-vendored=true
+config/** linguist-vendored=true
+database/** linguist-vendored=true
+examples/** linguist-vendored=true
+resources/** linguist-vendored=true
+routes/** linguist-vendored=true
