@@ -1,0 +1,4 @@
+# Exclude preserved legacy PayBridge PHP reference files from GitHub language stats
+*.php linguist-vendored
+composer.json linguist-vendored
+composer.lock linguist-vendored
