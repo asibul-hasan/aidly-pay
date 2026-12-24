@@ -1,0 +1,501 @@
+{
+  "StripeDriver": {
+    "source": "src/Drivers/StripeDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "customer_email",
+      "order_id",
+      "product_name",
+      "session_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "customer_email",
+      "data",
+      "type"
+    ],
+    "config_keys": [
+      "cancel_url",
+      "secret_key",
+      "success_url"
+    ],
+    "endpoint_literals": [
+      "https://api.stripe.com/v1"
+    ]
+  },
+  "NowPaymentsDriver": {
+    "source": "src/Drivers/NowPaymentsDriver.php",
+    "input_keys": [
+      "amount",
+      "cancel_url",
+      "currency",
+      "ipn_url",
+      "pay_currency",
+      "payment_id",
+      "product_name",
+      "success_url",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "order_id",
+      "pay_amount",
+      "pay_currency",
+      "payment_id",
+      "payment_status",
+      "price_amount",
+      "price_currency"
+    ],
+    "config_keys": [
+      "api_key",
+      "cancel_url",
+      "ipn_secret",
+      "ipn_url",
+      "success_url"
+    ],
+    "endpoint_literals": [
+      "https://api-sandbox.nowpayments.io/v1",
+      "https://api.nowpayments.io/v1"
+    ]
+  },
+  "SurjoPayDriver": {
+    "source": "src/Drivers/SurjoPayDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "customer_address",
+      "customer_city",
+      "customer_name",
+      "customer_phone",
+      "customer_post_code",
+      "order_id",
+      "store_id",
+      "token",
+      "transaction_id",
+      "value1",
+      "value2",
+      "value3",
+      "value4"
+    ],
+    "webhook_keys": [
+      "order_id"
+    ],
+    "config_keys": [
+      "cancel_url",
+      "merchant_name",
+      "merchant_password",
+      "merchant_prefix",
+      "success_url"
+    ],
+    "endpoint_literals": [
+      "https://engine.shurjopayment.com",
+      "https://sandbox.shurjopayment.com"
+    ]
+  },
+  "BanglaQrDriver": {
+    "source": "src/Drivers/BanglaQrDriver.php",
+    "input_keys": [
+      "amount",
+      "status",
+      "tran_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "amount",
+      "bill_number",
+      "payment_status",
+      "status",
+      "tran_id",
+      "transaction_id"
+    ],
+    "config_keys": [
+      "acquirer_bin",
+      "api_url",
+      "callback_url",
+      "mcc",
+      "merchant_city",
+      "merchant_id",
+      "merchant_name",
+      "secret_key",
+      "terminal_id",
+      "verify_url"
+    ],
+    "endpoint_literals": [
+      "https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=10&data="
+    ]
+  },
+  "SSLCommerzDriver": {
+    "source": "src/Drivers/SSLCommerzDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "customer_address",
+      "customer_city",
+      "customer_country",
+      "customer_email",
+      "customer_name",
+      "customer_phone",
+      "customer_postcode",
+      "customer_state",
+      "multi_card_name",
+      "product_name",
+      "tran_id",
+      "transaction_id",
+      "val_id"
+    ],
+    "webhook_keys": [
+      "amount",
+      "currency",
+      "tran_id",
+      "verify_key",
+      "verify_sign"
+    ],
+    "config_keys": [
+      "cancel_url",
+      "fail_url",
+      "store_id",
+      "store_password",
+      "success_url"
+    ],
+    "endpoint_literals": [
+      "https://sandbox.sslcommerz.com",
+      "https://securepay.sslcommerz.com"
+    ]
+  },
+  "NagadDriver": {
+    "source": "src/Drivers/NagadDriver.php",
+    "input_keys": [
+      "amount",
+      "customer_name",
+      "customer_phone",
+      "paymentReferenceId",
+      "payment_ref_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "orderId",
+      "status"
+    ],
+    "config_keys": [
+      "callback_url",
+      "merchant_id",
+      "private_key",
+      "public_key"
+    ],
+    "endpoint_literals": [
+      "https://api.mynagad.com/api/dfs",
+      "https://sandbox.mynagad.com:10080/remote-payment-gateway-1.0/api/dfs"
+    ]
+  },
+  "BinancePayDriver": {
+    "source": "src/Drivers/BinancePayDriver.php",
+    "input_keys": [
+      "amount",
+      "cancel_url",
+      "currency",
+      "goods_category",
+      "goods_type",
+      "merchantTradeNo",
+      "orderAmount",
+      "product_detail",
+      "product_id",
+      "product_name",
+      "return_url",
+      "terminal_type",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "bizStatus",
+      "data"
+    ],
+    "config_keys": [
+      "api_key",
+      "cancel_url",
+      "return_url",
+      "secret_key"
+    ],
+    "endpoint_literals": [
+      "https://bpay.binanceapi.com"
+    ]
+  },
+  "UpayDriver": {
+    "source": "src/Drivers/UpayDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "data",
+      "invoice_id",
+      "transaction_id",
+      "txn_id"
+    ],
+    "webhook_keys": [
+      "invoice_id",
+      "status",
+      "txn_id"
+    ],
+    "config_keys": [
+      "callback_url",
+      "merchant_code",
+      "merchant_id",
+      "merchant_key",
+      "merchant_name"
+    ],
+    "endpoint_literals": [
+      "https://pg.upaybd.com",
+      "https://uat-pg.upaybd.com"
+    ]
+  },
+  "PortPayDriver": {
+    "source": "src/Drivers/PortPayDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "customer_email",
+      "customer_name",
+      "customer_phone",
+      "order_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "order_id",
+      "status"
+    ],
+    "config_keys": [
+      "app_key",
+      "callback_url",
+      "cancel_url",
+      "secret_key"
+    ],
+    "endpoint_literals": [
+      "https://api.portpay.io/api/v1",
+      "https://sandbox.portpay.io/api/v1"
+    ]
+  },
+  "AamarpayDriver": {
+    "source": "src/Drivers/AamarpayDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "customer_address",
+      "customer_city",
+      "customer_country",
+      "customer_email",
+      "customer_name",
+      "customer_phone",
+      "customer_post_code",
+      "customer_state",
+      "mer_txnid",
+      "product_name",
+      "tran_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "mer_txnid",
+      "pay_status",
+      "tran_id"
+    ],
+    "config_keys": [
+      "cancel_url",
+      "fail_url",
+      "signature_key",
+      "store_id",
+      "success_url"
+    ],
+    "endpoint_literals": [
+      "https://sandbox.aamarpay.com",
+      "https://secure.aamarpay.com"
+    ]
+  },
+  "BkashTokenizeDriver": {
+    "source": "src/Drivers/BkashTokenizeDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "paymentID",
+      "payment_id",
+      "status",
+      "transaction_id"
+    ],
+    "webhook_keys": [],
+    "config_keys": [
+      "app_key",
+      "app_secret",
+      "callback_url",
+      "password",
+      "username"
+    ],
+    "endpoint_literals": [
+      "https://tokenized.pay.bka.sh/v1.2.0-beta/tokenized",
+      "https://tokenized.sandbox.bka.sh/v1.2.0-beta/tokenized"
+    ]
+  },
+  "BkashPwgDriver": {
+    "source": "src/Drivers/BkashPwgDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "paymentID",
+      "payment_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [],
+    "config_keys": [
+      "app_key",
+      "app_secret",
+      "callback_url",
+      "password",
+      "username"
+    ],
+    "endpoint_literals": [
+      "https://pay.bka.sh/v1.2.0-beta",
+      "https://pay.sandbox.bka.sh/v1.2.0-beta"
+    ]
+  },
+  "RocketDriver": {
+    "source": "src/Drivers/RocketDriver.php",
+    "input_keys": [
+      "amount",
+      "currency",
+      "order_id",
+      "product_name",
+      "trans_id",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "RESULT",
+      "order_id"
+    ],
+    "config_keys": [
+      "callback_url",
+      "merchant_id"
+    ],
+    "endpoint_literals": [
+      "https://ecom.dutchbanglabank.com/ecomws",
+      "https://ecomtest.dutchbanglabank.com/ecomws"
+    ]
+  },
+  "PayPalDriver": {
+    "source": "src/Drivers/PayPalDriver.php",
+    "input_keys": [
+      "access_token",
+      "amount",
+      "currency",
+      "product_name",
+      "token",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "event_type",
+      "resource"
+    ],
+    "config_keys": [
+      "cancel_url",
+      "client_id",
+      "secret",
+      "success_url"
+    ],
+    "endpoint_literals": [
+      "https://api-m.paypal.com",
+      "https://api-m.sandbox.paypal.com"
+    ]
+  },
+  "EpsDriver": {
+    "source": "src/Drivers/EpsDriver.php",
+    "input_keys": [
+      "CustomerOrderId",
+      "EPSTransactionId",
+      "EPSTransactionId_",
+      "MerchantTransactionId",
+      "ProductList",
+      "Status",
+      "amount",
+      "currency",
+      "customer_address",
+      "customer_address2",
+      "customer_city",
+      "customer_country",
+      "customer_email",
+      "customer_name",
+      "customer_phone",
+      "customer_postcode",
+      "customer_state",
+      "extra_payload",
+      "merchantTransactionId",
+      "merchant_transaction_id",
+      "no_of_items",
+      "order_id",
+      "product_category",
+      "product_list",
+      "product_name",
+      "product_profile",
+      "shipment_address",
+      "shipment_address2",
+      "shipment_city",
+      "shipment_country",
+      "shipment_name",
+      "shipment_postcode",
+      "shipment_state",
+      "shipping_method",
+      "status",
+      "tran_id",
+      "transaction_id",
+      "user_id",
+      "value_a",
+      "value_b",
+      "value_c",
+      "value_d"
+    ],
+    "webhook_keys": [
+      "EPSTransactionId_",
+      "MerchantTransactionId",
+      "merchantTransactionId",
+      "merchant_transaction_id",
+      "transaction_id"
+    ],
+    "config_keys": [
+      "EPSBaseURL",
+      "EPSDeviceTypeID",
+      "EPSHashkey",
+      "EPSMerchentID",
+      "EPSPassword",
+      "EPSStoreID",
+      "EPSUserName",
+      "base_url",
+      "callback_url",
+      "cancel_url",
+      "device_type_id",
+      "fail_url",
+      "hash_key",
+      "hashkey",
+      "merchant_id",
+      "merchent_id",
+      "password",
+      "store_id",
+      "success_url",
+      "username"
+    ],
+    "endpoint_literals": [
+      "https://pgapi.eps.com.bd",
+      "https://sandboxpgapi.eps.com.bd"
+    ]
+  },
+  "SonaliPayDriver": {
+    "source": "src/Drivers/SonaliPayDriver.php",
+    "input_keys": [
+      "amount",
+      "transaction_id"
+    ],
+    "webhook_keys": [
+      "status",
+      "transaction_id"
+    ],
+    "config_keys": [
+      "callback_url",
+      "merchant_id"
+    ],
+    "endpoint_literals": [
+      "https://spg.sonalibank.com.bd:7070",
+      "https://spg.sonalibank.com.bd:8080"
+    ]
+  }
+}

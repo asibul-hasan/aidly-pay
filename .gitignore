@@ -10,3 +10,6 @@
 .DS_Store
 Thumbs.db
 /docs/
+/dist/
+/.runtime/
+!.env.example
